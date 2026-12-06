@@ -1,0 +1,42 @@
+=================================================
+  OPTIZET - GHID PROPRIETAR (citeste o data)
+=================================================
+
+CE E IN ARHIVA ASTA:
+  netlify/        -> codul serverului (activare + conturi)
+  public/         -> siteul + aplicatia (Optizet.zip pe care il descarca oamenii)
+  netlify.toml    -> setari Netlify
+  package.json    -> dependinte
+
+-------------------------------------------------
+1) CUM O URCI (o SINGURA data)
+-------------------------------------------------
+  - Deschide ACELASI repo de GitHub de pe care merge deja site-ul
+    (NU face repo nou, NU pavel495/optimizari).
+  - Trage INAUNTRU, la RADACINA repo-ului, cele 4 lucruri de mai sus
+    (folderele netlify si public + netlify.toml + package.json).
+    NU folderul "activare-netlify", ci ce e IN el.
+  - Commit. Netlify face singur build + deploy in ~1 minut.
+
+-------------------------------------------------
+2) PANOUL TAU DE OWNER (de aici dai licente)
+-------------------------------------------------
+  https://optizetx.netlify.app/activate?admin=optizet-b91ea0f8
+
+  - "DA O LICENTA NOUA" -> iti scoate o cheie OPTZ-...; o copiezi si o trimiti.
+  - Omul isi face cont in aplicatie cu cheia aia (o singura data).
+  - In tabel vezi toti utilizatorii: nume, cheia lor, PC, cand s-au logat.
+  - "sterge" elibereaza licenta (ex. daca omul si-a reinstalat Windows).
+
+  !! ADRESA ASTA E SECRETA - contine parola ta de owner. Nu o da nimanui.
+
+-------------------------------------------------
+3) CUM FUNCTIONEAZA PT OAMENI
+-------------------------------------------------
+  - Intra pe optizetx.netlify.app -> Download -> dezarhiveaza -> START.bat
+  - Prima data: "CONT NOU" -> pune cheia primita + isi alege nume si parola.
+  - Data viitoare: doar "AM DEJA CONT" cu numele si parola lui.
+  - O licenta = un singur cont. Aplicatia e criptata, nu poate fi copiata.
+
+Secretele tale (secret HMAC, parola owner) sunt deja bagate in cod.
+Pastreaza arhiva asta la tine; nu o da mai departe - oamenilor le dai doar cheia.
